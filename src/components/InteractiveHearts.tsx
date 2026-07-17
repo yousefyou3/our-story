@@ -42,6 +42,7 @@ export function InteractiveHearts() {
   return (
     <section
       id="together"
+      data-gsap="fade-up"
       className="relative z-10 cursor-pointer py-24 md:py-32 section-padding"
       onClick={spawn}
       data-cursor="hover"

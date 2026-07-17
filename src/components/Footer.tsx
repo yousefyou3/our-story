@@ -5,7 +5,7 @@ import { siteConfig } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="relative z-10 border-t border-white/5 py-16 section-padding">
+    <footer data-gsap="fade-up" className="relative z-10 border-t border-white/5 py-16 section-padding">
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
