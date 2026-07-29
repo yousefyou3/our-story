@@ -2,7 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { siteConfig } from "@/data/site";
+import { getTheme } from "@/lib/themes";
 import "./globals.css";
+
+const classicTheme = getTheme("classic");
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -34,14 +37,14 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#070709",
+  themeColor: classicTheme.themeColor,
   width: "device-width",
   initialScale: 1,
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme={siteConfig.theme}>
       <body className={`${manrope.variable} ${cormorant.variable} antialiased`}>
         <AppProviders>{children}</AppProviders>
       </body>
