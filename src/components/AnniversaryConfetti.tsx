@@ -5,6 +5,10 @@ import confetti from "canvas-confetti";
 import { siteConfig } from "@/data/site";
 import { importantDates } from "@/data/dates";
 import { isAnniversaryToday } from "@/lib/dates";
+import { getTheme } from "@/lib/themes";
+
+const classic = getTheme("classic").swatches;
+const CONFETTI_COLORS = [classic.rose, classic.champagne, classic.pearl, classic.ink];
 
 export function AnniversaryConfetti() {
   useEffect(() => {
@@ -23,14 +27,14 @@ export function AnniversaryConfetti() {
         angle: 60,
         spread: 55,
         origin: { x: 0, y: 0.7 },
-        colors: ["#c9a227", "#f7f1e8", "#c98b93", "#d9cbb8"],
+        colors: CONFETTI_COLORS,
       });
       confetti({
         particleCount: 3,
         angle: 120,
         spread: 55,
         origin: { x: 1, y: 0.7 },
-        colors: ["#c9a227", "#f7f1e8", "#c98b93", "#d9cbb8"],
+        colors: CONFETTI_COLORS,
       });
 
       if (Date.now() < end) requestAnimationFrame(frame);

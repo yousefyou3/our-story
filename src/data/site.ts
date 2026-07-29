@@ -4,12 +4,13 @@ export const siteConfig = {
     partner: "My Love",
   },
   brand: "Our Story",
-  tagline: "A private atlas of us",
+  theme: "classic",
+  tagline: "Another year of us, ya alby",
   heroTitle: "Our Story",
   heroSubtitle:
-    "A cinematic keepsake of the moments that made us — written in light, memory, and gold.",
+    "Anniversary edition — a soft little atlas of every laugh, every late-night talk, and every time we chose each other again.",
   relationshipStartDate: "2024-02-14",
-  footerMessage: "Forever isn't long enough with you.",
+  footerMessage: "Happy forever-anniversary — mew3odetesh, always.",
   secretSequence: ["story", "gallery", "letter", "story"],
   music: {
     src: "/audio/our-song.mp3",
@@ -17,8 +18,8 @@ export const siteConfig = {
     artist: "Replace this track anytime",
   },
   seo: {
-    title: "Our Story | A Digital Love Letter",
+    title: "Our Story | Anniversary Keepsake",
     description:
-      "A premium interactive scrapbook and love story — memories, milestones, and moments held with care.",
+      "A private anniversary keepsake of our story — memories, milestones, and a whole lot of love held with care.",
   },
 } as const;
